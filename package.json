@@ -1,0 +1,9 @@
+{
+  "name": "mcp-simple-adder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "一个用 Python 编写的 MCP 加法服务示例",
+  "scripts": {
+    "start": "python3 main.py"
+  }
+}
